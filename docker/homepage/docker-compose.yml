@@ -1,6 +1,6 @@
 services:
   homepage-init:
-    image: alpine/git:v2.54.0
+    image: alpine/git:v2.54.1
     container_name: homepage-init
     entrypoint: sh
     command: >
