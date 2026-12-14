@@ -7,7 +7,8 @@ services:
     ports:
       - "8282:80"
     environment:
-      - TZ=Europe/Dublin
+      TZ: "Europe/Dublin"
+      SSRF_ALLOWLIST: ${SSRF_ALLOWLIST:-}
     volumes:
       - wallos_db:/var/www/html/db
       - wallos_logos:/var/www/html/images/uploads/logos
