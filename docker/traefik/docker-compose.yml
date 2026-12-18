@@ -67,6 +67,8 @@ services:
         target: /etc/traefik/dynamic/traefik-dashboard.yml
       - source: homeassistant
         target: /etc/traefik/dynamic/homeassistant.yml
+      - source: openwebui
+        target: /etc/traefik/dynamic/openwebui.yml
     networks:
       - traefik
 
