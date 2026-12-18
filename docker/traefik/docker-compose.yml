@@ -117,6 +117,22 @@ configs:
             loadBalancer:
               servers:
                 - url: "${HOMEASSISTANT_URL}"
+  openwebui:
+    content: |
+      http:
+        routers:
+          openwebui:
+            rule: "Host(`openwebui.${DOMAIN}`)"
+            entryPoints:
+              - websecure
+            tls:
+              certResolver: letsencrypt
+            service: openwebui
+        services:
+          openwebui:
+            loadBalancer:
+              servers:
+                - url: "${OPENWEBUI_URL}"
 
   traefik_dashboard:
     content: |
