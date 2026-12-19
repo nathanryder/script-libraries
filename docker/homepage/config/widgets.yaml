@@ -10,7 +10,7 @@
     text_size: xs
     format:
         timeStyle: short
-        dateStyle: long
+        dateStyle: short
         hour12: true
 
 - openmeteo:
