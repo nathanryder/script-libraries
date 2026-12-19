@@ -1,3 +1,13 @@
+---
+title: Adding a Service to Authentik
+description: 
+published: true
+date: 2026-12-19T17:34:41.641Z
+tags: 
+editor: markdown
+dateCreated: 2026-05-31T13:14:04.008Z
+---
+
 # Adding a Service to Authentik
 
 ## Forward Auth (Proxy Provider)
