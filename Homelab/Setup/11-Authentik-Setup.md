@@ -1,3 +1,13 @@
+---
+title: 11. Authentik Setup
+description: 
+published: true
+date: 2026-12-19T17:34:46.436Z
+tags: 
+editor: markdown
+dateCreated: 2026-05-31T13:14:10.813Z
+---
+
 # 11. Authentik Setup
 
 Authentik is the identity provider handling all authentication across services. It runs on the Core VM alongside a dedicated PostgreSQL database. Redis is shared with the existing Redis instance used by traefik-kop.
