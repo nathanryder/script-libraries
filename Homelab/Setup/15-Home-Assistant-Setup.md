@@ -1,3 +1,13 @@
+---
+title: 15. Home Assistant Setup
+description: 
+published: true
+date: 2026-12-19T17:34:49.614Z
+tags: 
+editor: markdown
+dateCreated: 2026-05-31T13:14:15.984Z
+---
+
 # 15. Home Assistant Setup
 
 Home Assistant runs on a dedicated HAOS VM. It is not Docker-managed - HAOS handles its own services via the addon supervisor. Traefik proxies to it via a file provider config. Authentication uses the hass-oidc-auth custom integration via HACS.
