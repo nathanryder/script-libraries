@@ -1,3 +1,13 @@
+---
+title: index
+description: 
+published: true
+date: 2026-12-19T17:32:19.596Z
+tags: 
+editor: markdown
+dateCreated: 2026-05-31T13:14:31.277Z
+---
+
 # DNS Issues
 
 ## systemd-resolved Conflict
@@ -42,13 +52,15 @@ sudo chattr +i /etc/resolv.conf
 
 ---
 
-## eir Router DNS Limitation
+## eir Router DNS Limitation (old router, no longer applies)
 
 **Symptom:** Setting `192.168.1.4` as the DNS server in the eir router's WAN DNS settings does not affect LAN clients. LAN DNS settings have no DNS field exposed.
 
 **Cause:** The eir Sagemcom router does not expose a LAN DNS field in its standard UI. The WAN DNS setting only affects the router's own DNS queries, not what is handed out to LAN clients via DHCP.
 
 **Workaround:** Set DNS manually on each device pointing at `192.168.1.4`. The JavaScript console trick (`$.xmo.setValuesTree`) may work but does not reliably survive router reboots.
+
+**Now:** the FRITZ!Box replaced the eir router as the main router and can hand out AdGuard via DHCP (Home Network > Network > Network Settings > IPv4 Settings > Local DNS server).
 
 ---
 
@@ -83,3 +95,4 @@ dig servicename.lan.nathanryder.xyz @192.168.1.4
 ```
 
 For containers on the Core VM that need to resolve internal domains, add the `dns:` section to their compose file.
+
