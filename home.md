@@ -1,8 +1,8 @@
 ---
 title: Homepage
 description: 
-published: true
-date: 2026-05-30T21:17:38.324Z
+published: false
+date: 2026-12-19T17:31:16.634Z
 tags: 
 editor: markdown
 dateCreated: 2026-05-30T21:17:38.324Z
