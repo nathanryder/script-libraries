@@ -1,3 +1,13 @@
+---
+title: 12. Wiki.js Setup
+description: 
+published: true
+date: 2026-12-19T17:34:47.998Z
+tags: 
+editor: markdown
+dateCreated: 2026-05-31T13:14:12.538Z
+---
+
 # 12. Wiki.js Setup
 
 Wiki.js runs on the Services VM with PostgreSQL as its database. All pages are stored as markdown files in a dedicated `wiki` branch of the homelab git repo, making content accessible via Obsidian as a fallback.
