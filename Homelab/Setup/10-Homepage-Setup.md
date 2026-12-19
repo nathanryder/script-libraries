@@ -1,3 +1,13 @@
+---
+title: 10. Homepage Setup
+description: 
+published: true
+date: 2026-12-19T17:34:44.880Z
+tags: 
+editor: markdown
+dateCreated: 2026-05-31T13:14:09.114Z
+---
+
 # 10. Homepage Setup
 
 Homepage is the service dashboard running on the Core VM. It auto-discovers services via Docker labels and displays them as tiles with optional live widgets.
