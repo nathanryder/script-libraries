@@ -1,8 +1,8 @@
 ---
-title: 5-AdGuard-Setup
+title: 5. AdGuard Setup
 description: 
 published: true
-date: 2026-12-19T17:32:16.482Z
+date: 2026-12-19T17:35:04.217Z
 tags: 
 editor: markdown
 dateCreated: 2026-05-31T13:14:21.125Z
