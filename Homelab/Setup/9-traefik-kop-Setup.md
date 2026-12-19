@@ -1,3 +1,13 @@
+---
+title: 9. traefik-kop Setup
+description: 
+published: true
+date: 2026-12-19T17:34:55.827Z
+tags: 
+editor: markdown
+dateCreated: 2026-05-31T13:14:26.179Z
+---
+
 # 9. traefik-kop Setup
 
 traefik-kop runs on the Services VM and publishes Docker container labels to Redis on the Core VM. Traefik reads from Redis via its Redis provider, giving auto-discovery of Services VM containers without running a second Traefik instance.
