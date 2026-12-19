@@ -1,8 +1,8 @@
 ---
-title: 3-Tailscale-Setup
+title: 3. Tailscale Setup
 description: 
 published: true
-date: 2026-05-31T19:58:50.513Z
+date: 2026-12-19T17:34:57.369Z
 tags: 
 editor: markdown
 dateCreated: 2026-05-31T13:14:17.679Z
