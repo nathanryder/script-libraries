@@ -1,3 +1,13 @@
+---
+title: Recovering from Authentik Outage
+description: 
+published: true
+date: 2026-12-19T17:34:43.283Z
+tags: 
+editor: markdown
+dateCreated: 2026-05-31T13:14:05.752Z
+---
+
 # Recovering from Authentik Outage
 
 If Authentik goes down, services protected by forward auth become inaccessible via their domain. Services with native OIDC also lose SSO login.
