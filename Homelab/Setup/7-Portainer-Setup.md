@@ -1,3 +1,13 @@
+---
+title: 7. Portainer Setup
+description: 
+published: true
+date: 2026-12-19T17:34:54.292Z
+tags: 
+editor: markdown
+dateCreated: 2026-05-31T13:14:24.467Z
+---
+
 # 7. Portainer Setup
 
 Portainer provides a web UI for managing Docker containers on both VMs. The Core VM runs the full Portainer CE instance. The Services VM runs the Portainer Edge Agent which connects back to the Core VM.
