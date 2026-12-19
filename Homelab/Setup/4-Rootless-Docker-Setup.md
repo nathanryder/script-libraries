@@ -1,3 +1,13 @@
+---
+title: 4. Rootless Docker Setup
+description: 
+published: true
+date: 2026-12-19T17:34:51.190Z
+tags: 
+editor: markdown
+dateCreated: 2026-05-31T13:14:19.370Z
+---
+
 # 4. Rootless Docker Setup
 
 Docker runs in rootless mode on both VMs. This means the Docker daemon runs as an unprivileged user rather than root, reducing the blast radius of any container escape or compromise.
