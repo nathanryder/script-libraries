@@ -1,3 +1,13 @@
+---
+title: 5-AdGuard-Setup
+description: 
+published: true
+date: 2026-12-19T17:32:16.482Z
+tags: 
+editor: markdown
+dateCreated: 2026-05-31T13:14:21.125Z
+---
+
 # 5. AdGuard Setup
 
 AdGuard Home runs on the Core VM as a Docker container in bridge networking mode. It serves as the DNS server for the entire network, handling ad blocking and providing local DNS rewrites for internal services.
@@ -57,13 +67,9 @@ This means all internal services resolve to the Core VM (where Traefik is) witho
 
 ### Router DNS
 
-The eir Sagemcom router does not expose a DNS field in its normal UI. Options:
+The router is now a FRITZ!Box, which can hand out AdGuard as the DNS server via DHCP: Home Network > Network > Network Settings > IPv4 Settings > Local DNS server = `192.168.1.4`.
 
-1. Set DNS manually on each device to `192.168.1.4`
-2. Use the JavaScript console trick in the router UI (may not survive reboots)
-3. Let AdGuard handle DHCP instead of the router
-
-Currently DNS is set manually on devices as the most reliable approach given the eir router's limitations.
+(The old eir Sagemcom router had no LAN DNS field, so DNS had to be set manually on each device. That no longer applies.)
 
 ## Known Issues
 
@@ -74,3 +80,4 @@ AdGuard runs in bridge networking mode rather than host mode due to rootless Doc
 Host network mode was attempted but does not work correctly in rootless Docker - the container gets its own network namespace rather than sharing the host's, so `192.168.1.4` never appears as a listening interface.
 
 macvlan and ipvlan were also attempted but both require kernel capabilities not available in rootless Docker.
+
