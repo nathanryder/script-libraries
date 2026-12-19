@@ -1,3 +1,13 @@
+---
+title: Adding a New Service
+description: 
+published: true
+date: 2026-12-19T17:34:40.045Z
+tags: 
+editor: markdown
+dateCreated: 2026-05-31T13:14:02.246Z
+---
+
 # Adding a New Service
 
 This runbook covers adding a new self-hosted service to the homelab. The steps differ depending on which VM the service runs on.
