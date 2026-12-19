@@ -2,11 +2,27 @@
 # For configuration options and examples, please see:
 # https://gethomepage.dev/configs/info-widgets/
 
-- resources:
-    cpu: true
-    memory: true
-    disk: /
+- datetime:
+    text_size: 2xl
+    format:
+        timeStyle: short
+        hour12: true
+
+- datetime:
+    text_size: md
+    format:
+        dateStyle: long
+        hour12: true
+
+- openmeteo:
+    label: Portlaoise
+    latitude: 53.036781
+    longitude: -7.297915
+    timezone: Europe/Dublin
+    units: metric
+    cache: 5 # Time in minutes to cache API responses, to stay within limits
 
 - search:
-    provider: duckduckgo
-    target: _blank
+    provider: google
+    target: _self
+
