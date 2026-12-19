@@ -1,8 +1,8 @@
 ---
-title: Architecture-Overview
+title: Architecture Overview
 description: 
 published: true
-date: 2026-12-19T17:32:08.638Z
+date: 2026-12-19T17:34:58.985Z
 tags: 
 editor: markdown
 dateCreated: 2026-05-31T13:13:55.443Z
