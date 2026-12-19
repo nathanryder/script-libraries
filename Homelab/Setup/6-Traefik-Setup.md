@@ -1,3 +1,13 @@
+---
+title: 6. Traefik Setup
+description: 
+published: true
+date: 2026-12-19T17:34:52.738Z
+tags: 
+editor: markdown
+dateCreated: 2026-05-31T13:14:22.831Z
+---
+
 # 6. Traefik Setup
 
 Traefik is the reverse proxy and SSL termination point for all services. It runs on the Core VM and handles routing, HTTPS, and automatic certificate management via Let's Encrypt.
