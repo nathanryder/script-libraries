@@ -95,7 +95,7 @@ services:
     dns:
       - 192.168.1.4
       - 1.1.1.1
-    environment:`
+    environment:
       <<: *rails_env
     networks:
       - sure_net
