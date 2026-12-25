@@ -136,7 +136,7 @@ services:
       - ${SERVER_UPLOADS_PATH:-./uploads}:/app/SparkyFitnessServer/uploads # Mount volume for Profile pictures and excercise images
 
   sparkyfitness-frontend:
-    image: codewithcj/sparkyfitness:v1.12.1
+    image: codewithcj/sparkyfitness:v1.13.2
     ports:
       - "${SPARKY_FITNESS_FRONTEND_PORT:-3004}:${NGINX_LISTEN_PORT:-80}"
     environment:
