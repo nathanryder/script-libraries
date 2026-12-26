@@ -68,7 +68,7 @@ services:
       - "traefik.http.routers.sure.rule=Host(`sure.${DOMAIN}`)"
       - "traefik.http.routers.sure.entrypoints=websecure"
       - "traefik.http.routers.sure.tls.certresolver=letsencrypt"
-      - "traefik.http.services.sure.loadbalancer.server.port=9000"
+      - "traefik.http.services.sure.loadbalancer.server.port=3000"
       - "homepage.group=Services VM"
       - "homepage.name=Sure Finance"
       - "homepage.icon=sure.png"
