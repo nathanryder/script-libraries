@@ -50,7 +50,7 @@ x-rails-env: &rails_env
 
 services:
   web:
-    image: ghcr.io/we-promise/sure:${SURE_IMAGE_TAG:-stable}
+    image: ghcr.io/we-promise/sure:2026.12.31-rc.3
     volumes:
       - app-storage:/rails/storage
     ports:
@@ -82,7 +82,7 @@ services:
       - sure_net
 
   worker:
-    image: ghcr.io/we-promise/sure:${SURE_IMAGE_TAG:-stable}
+    image: ghcr.io/we-promise/sure:2026.12.31-rc.3
     command: bundle exec sidekiq
     volumes:
       - app-storage:/rails/storage
