@@ -30,7 +30,7 @@ services:
       - sparkyfitness-network
 
   sparkyfitness-server:
-    image: codewithcj/sparkyfitness_server:v1.12.1
+    image: codewithcj/sparkyfitness_server:v1.13.2
     environment:
       # --- Database Connection ---
       SPARKY_FITNESS_DB_HOST: ${SPARKY_FITNESS_DB_HOST:-sparkyfitness-db} # Use the service name 'sparkyfitness-db' for inter-container communication
@@ -136,7 +136,7 @@ services:
       - ${SERVER_UPLOADS_PATH:-./uploads}:/app/SparkyFitnessServer/uploads # Mount volume for Profile pictures and excercise images
 
   sparkyfitness-frontend:
-    image: codewithcj/sparkyfitness:v1.12.1
+    image: codewithcj/sparkyfitness:v1.13.2
     ports:
       - "${SPARKY_FITNESS_FRONTEND_PORT:-3004}:${NGINX_LISTEN_PORT:-80}"
     environment:
